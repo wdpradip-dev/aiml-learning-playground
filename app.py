@@ -64,8 +64,10 @@ if not GROQ_API_KEY:
 client = Groq(api_key=GROQ_API_KEY)
 
 MODELS = {
-    "Llama 3.3 70B (smart)": "llama-3.3-70b-versatile",
-    "Llama 3.1 8B (fast)": "llama-3.1-8b-instant",
+    "GPT-OSS 120B": "openai/gpt-oss-120b",
+    "GPT-OSS 20B (Fastest)": "openai/gpt-oss-20b",
+    "Qwen3.6 27B": "qwen/qwen3.6-27b",
+    "Groq Compound": "groq/compound",
 }
 
 with st.sidebar:
